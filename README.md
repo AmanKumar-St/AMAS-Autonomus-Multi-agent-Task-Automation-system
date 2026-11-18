@@ -9,7 +9,7 @@
 
 **AMAS (Autonomous Multi-Agent Task Automation System)** is an enterprise-grade agentic workflow orchestration platform. It transforms standard prompt-and-response AI into an autonomous execution engine that dynamically plans, executes, audits, and self-heals complex analytical and operational tasks.
 
-Live deployment: https://amas-autonomus-multi-agent-task-automation-syste-production.up.railway.app/
+Live deployment: [https://amas-autonomus-multi-agent-task-automation-syste-production.up.railway.app/](https://amas-autonomus-multi-agent-task.onrender.com/)
 
 Unlike fragile LLM wrappers or monolithic chat interfaces that hallucinate calculations and fabricate data, AMAS implements **dynamic Directed Acyclic Graph (DAG) task synthesis**, **strict 5-tier tool hierarchy precedence**, a **shared typed blackboard memory**, **independent verification gates with mathematical recalculation**, **multi-provider web intelligence**, and **provider-agnostic model routing**.
 
